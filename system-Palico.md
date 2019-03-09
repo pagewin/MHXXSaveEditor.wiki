@@ -1,0 +1,86 @@
+## Palico
+
+Offset (Hex)|Size|Description
+------------|----|-----------
+000|32|Name
+020|4|XP
+024|1|Level
+025|1|[Bias](#bias)
+026|1|Enthusiasm
+027|1|Target
+028|8|Equipped Support Move 1-8
+030|8|Equipped Skill 1-8
+038|16|Support Move 1-16
+048|12|Skill 1-12
+054|2|Support Move "RNG"
+056|2|Skill "RNG"
+058|4|Original owner's ID (first half of Guild Card ID)
+05C|3|Bias-specific ID ?
+05F|1|Palico ID ?
+060|60|Greeting
+09C|32|Name Giver
+0BC|32|Previous Master
+0DC|4|Unknown
+0E0|4|Hired/Active/Training/etc. status info
+0E4|42|Unknown
+10E|1|Unknown
+10F|1|Voice
+110|1|Eye
+111|1|Clothing
+112|2|Unknown
+114|1|Coat
+115|1|Ears
+116|1|Tails
+117|3|Unknown
+11A|4|Coat RGBA value
+11E|4|Right Eye RGBA Value
+122|4|Left Eye RGBA Value
+126|4|Vest/Apron RGBA Value
+12A|20|Unused color values (RGBA - always sets of 00 00 00 FF)
+13E|6|Unknown
+
+### Bias (0x25)
+Byte|Bias
+----|----
+0|Charisma
+1|Fighting
+2|Protection
+3|Assist
+4|Healing
+5|Bombing
+6|Gathering
+7|Beast
+
+### Status (0xE0)
+Byte|Status
+----|------
+0|Not hired
+32|Standby (not doing anything
+33|Selected Palico 1
+34|Selected Palico 2
+40|Meownster Hunter
+160|DLC standby
+161|DLC standby (duplicate?)
+162|DLC selected Palico 1
+163|DLC selected Palico 2
+168|DLC Meownster Hunter
+
+### Job (0xE2)
+Byte|Job
+----|---
+0|No special job
+8|Ordering items
+16|Dojo
+
+### Training (0xE1)
+Byte|Training
+----|--------
+0|?
+5|?
+21|?
+
+### Prowler (0xE3)
+Byte|Prowler
+----|-------
+0|Not selected as Prowler
+1|Selected as Prowler
