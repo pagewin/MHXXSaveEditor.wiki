@@ -41,12 +41,12 @@ Offset (Hex)|Size|Description
 05EA6|274|Monster Hunts (Kills)
 05FB8|274|Monster Hunts (Captures)
 060CA|548|Monster Sizes/Crown Sizes (4 bytes per monster)
-062EE|36|[Equipment](MHXX-Equipment-Structure) box slot 1
+062EE|36|[Equipment](system-equipment) box slot 1
 ...|...|...
-17C0A|36|[Equipment](MHXX-Equipment-Structure) box slot 2000
-17C2E|36|[Palico equipment](MHXX-Equipment-Structure) box slot 1
+17C0A|36|[Equipment](system-equipment)) box slot 2000
+17C2E|36|[Palico equipment](system-palico-equipment)) box slot 1
 ...|...|...
-208AA|36|[Palico equipment](MHXX-Equipment-Structure) box slot 1000
+208AA|36|[Palico equipment](system-palico-equipment)) box slot 1000
 208CE|7101|Unknown
 2248B|4|Play time
 2248F|5,816|Unknown
@@ -71,7 +71,7 @@ Offset (Hex)|Size|Description
 ...|...|...
 2A4C2|324|[Palico](system-Palico) 60
 2A606|641,975|Unknown
-C71BD|4,984?|[Player Guild Card](MHXX-Guild-Card-Structure)
+C71BD|4,984?|[Player Guild Card](system-guild-card)
 11D629|60|Shout out 1
 ...|...|...
 11E12D|60|Shout out 48
