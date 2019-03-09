@@ -1,13 +1,13 @@
 # Table of Contents
 * [Palico](#palico)
-* [Bias](#bias-0x25)
-* [Target](#target-0x27)
-* [Support Move RNG](#support-move-rng-0x54)
-* [Skill RNG](#skill-rng-0x56)
-* [Status](#status-0xe0)
-* [Training](#training-0xe1)
-* [Current job](#job-0xe2)
-* [Prowler](#prowler-0xe3)
+  * [Bias](#bias-0x25)
+  * [Target](#target-0x27)
+  * [Support Move RNG](#support-move-rng-0x54)
+  * [Skill RNG](#skill-rng-0x56)
+  * [Status](#status-0xe0)
+  * [Training](#training-0xe1)
+  * [Current job](#job-0xe2)
+  * [Prowler](#prowler-0xe3)
 
 # Palico
 
