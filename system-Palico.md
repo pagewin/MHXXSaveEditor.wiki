@@ -5,15 +5,15 @@ Offset (Hex)|Size|Description
 000|32|Name
 020|4|XP
 024|1|Level
-025|1|[Bias](#bias)
+025|1|[Bias](#Bias (0x25))
 026|1|Enthusiasm
-027|1|Target
+027|1|[Target](#Target (0x27))
 028|8|Equipped Support Move 1-8
 030|8|Equipped Skill 1-8
 038|16|Support Move 1-16
 048|12|Skill 1-12
-054|2|Support Move "RNG"
-056|2|Skill "RNG"
+054|2|[Support Move RNG](#Support Move RNG)
+056|2|[Skill RNG](#Skill RNG)
 058|4|Original owner's ID (first half of Guild Card ID)
 05C|3|Bias-specific ID ?
 05F|1|Palico ID ?
@@ -21,7 +21,10 @@ Offset (Hex)|Size|Description
 09C|32|Name Giver
 0BC|32|Previous Master
 0DC|4|Unknown
-0E0|4|Hired/Active/Training/etc. status info
+0E0|1|[Status](#Status (0xE0))
+0E1|1|[Training](#Training (0xE1))
+0E2|1|[Current job](#Job (0xE2))
+0E3|1|[Prowler](#Prowler (0xE3))
 0E4|42|Unknown
 10E|1|Unknown
 10F|1|Voice
@@ -65,19 +68,19 @@ Byte|Status
 163|DLC selected Palico 2
 168|DLC Meownster Hunter
 
-### Job (0xE2)
-Byte|Job
-----|---
-0|No special job
-8|Ordering items
-16|Dojo
-
 ### Training (0xE1)
 Byte|Training
 ----|--------
 0|?
 5|?
 21|?
+
+### Job (0xE2)
+Byte|Job
+----|---
+0|No special job
+8|Ordering items
+16|Dojo
 
 ### Prowler (0xE3)
 Byte|Prowler
