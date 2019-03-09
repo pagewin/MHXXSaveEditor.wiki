@@ -4,4 +4,5 @@
   * [Palico](system-Palico)
     * Support Moves
     * Skills
+  * [Equipment](system-equipment)
   * [Guild Card](system-guild-card)
