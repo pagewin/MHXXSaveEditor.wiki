@@ -44,9 +44,9 @@ Offset (Hex)|Size|Description
 062EE|36|[Equipment](system-equipment) box slot 1
 ...|...|...
 17C0A|36|[Equipment](system-equipment)) box slot 2000
-17C2E|36|[Palico equipment](system-palico-equipment)) box slot 1
+17C2E|36|[Palico equipment](system-equipment)) box slot 1
 ...|...|...
-208AA|36|[Palico equipment](system-palico-equipment)) box slot 1000
+208AA|36|[Palico equipment](system-equipment)) box slot 1000
 208CE|7101|Unknown
 2248B|4|Play time
 2248F|5,816|Unknown
