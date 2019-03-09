@@ -21,9 +21,9 @@ Offset (Hex)|Size|Description
 09C|32|Name Giver
 0BC|32|Previous Master
 0DC|4|Unknown
-0E0|1|[Status](#status-0xe0)
-0E1|1|[Training](#training-0xe1)
-0E2|1|[Current job](#job-0xe2)
+0E0|4|[Status](#status-0xe0)
+0E1|?|[Training](#training-0xe1)
+0E2|?|[Current job](#job-0xe2)
 0E3|1|[Prowler](#prowler-0xe3)
 0E4|42|Unknown
 10E|1|Unknown
