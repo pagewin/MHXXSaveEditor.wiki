@@ -5,15 +5,15 @@ Offset (Hex)|Size|Description
 000|32|Name
 020|4|XP
 024|1|Level
-025|1|[Bias](#Bias (0x25))
+025|1|[Bias](#bias-0x25)
 026|1|Enthusiasm
-027|1|[Target](#Target (0x27))
+027|1|[Target](#target-0x27)
 028|8|Equipped Support Move 1-8
 030|8|Equipped Skill 1-8
 038|16|Support Move 1-16
 048|12|Skill 1-12
-054|2|[Support Move RNG](#Support Move RNG)
-056|2|[Skill RNG](#Skill RNG)
+054|2|[Support Move RNG](#support-move-rng-0x54)
+056|2|[Skill RNG](#skill-rng-0x56)
 058|4|Original owner's ID (first half of Guild Card ID)
 05C|3|Bias-specific ID ?
 05F|1|Palico ID ?
@@ -21,10 +21,10 @@ Offset (Hex)|Size|Description
 09C|32|Name Giver
 0BC|32|Previous Master
 0DC|4|Unknown
-0E0|1|[Status](#Status (0xE0))
-0E1|1|[Training](#Training (0xE1))
-0E2|1|[Current job](#Job (0xE2))
-0E3|1|[Prowler](#Prowler (0xE3))
+0E0|1|[Status](#status-0xe0)
+0E1|1|[Training](#training-0xe1)
+0E2|1|[Current job](#job-0xe2)
+0E3|1|[Prowler](#prowler-0xe3)
 0E4|42|Unknown
 10E|1|Unknown
 10F|1|Voice
