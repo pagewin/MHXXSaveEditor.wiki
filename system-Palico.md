@@ -6,7 +6,7 @@
   * [Skill RNG](#skill-rng-0x56)
   * [Status](#status-0xe0)
   * [Training](#training-0xe1)
-  * [Current job](#job-0xe2)
+  * [Job](#job-0xe2)
   * [Prowler](#prowler-0xe3)
 
 # Palico
