@@ -1,4 +1,4 @@
-## Character
+## Hunter
 
 Offset (Hex)|Size|Description
 ------------|----|-----------
