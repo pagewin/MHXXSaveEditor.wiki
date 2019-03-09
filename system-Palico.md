@@ -1,4 +1,15 @@
-## Palico
+# Table of Contents
+* [Palico](#palico)
+* [Bias](#bias-0x25)
+* [Target](#target-0x27)
+* [Support Move RNG](#support-move-rng-0x54)
+* [Skill RNG](#skill-rng-0x56)
+* [Status](#status-0xe0)
+* [Training](#training-0xe1)
+* [Current job](#job-0xe2)
+* [Prowler](#prowler-0xe3)
+
+# Palico
 
 Offset (Hex)|Size|Description
 ------------|----|-----------
@@ -8,10 +19,10 @@ Offset (Hex)|Size|Description
 025|1|[Bias](#bias-0x25)
 026|1|Enthusiasm
 027|1|[Target](#target-0x27)
-028|8|Equipped Support Move 1-8
-030|8|Equipped Skill 1-8
-038|16|Support Move 1-16
-048|12|Skill 1-12
+028|8|Equipped [Support Move](system-support-move) 1-8
+030|8|Equipped [Skill](system-palico-skill) 1-8
+038|16|[Support Move](system-support-move) Move 1-16
+048|12|[Skill](system-palico-skill) 1-12
 054|2|[Support Move RNG](#support-move-rng-0x54)
 056|2|[Skill RNG](#skill-rng-0x56)
 058|4|Original owner's ID (first half of Guild Card ID)
