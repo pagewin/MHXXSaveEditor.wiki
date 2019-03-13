@@ -2,8 +2,8 @@ The values stored at Palico offsets 0x28 through 0x2F indicate equipped Support 
 
 Offsets 0x38 through 0x47 are known Support Moves, for a total of 16.
 
-|Value|Support Move|RNG|Bias|Hunt|
-|-----|------------|---|----|----|
+|Value|Support Move|RNG|Bias|Unlock|
+|-----|------------|---|----|------|
 |1|Herb Horn|:beginner:|-|
 |2|Health Horn|A||Great Maccao|
 |3|True Health Horn|:star:|Healing|-|
