@@ -11,9 +11,9 @@ Offsets 0x48 through 0x53 are for known Skills, for a total of 12. In game, the 
 |-----|-----|---|----|----|------------|
 |1|Health Up (S)|C||1|10|
 |2|Health Up (L)|B||2|20|
-|3|Attack Up (S)|:star:||1|5|
+|3|Attack Up (S)|:star:|Fighting|1|5|
 |4|Attack Up (L)|B||3|15|
-|5|Defense Up (S)|:star:||1|5|
+|5|Defense Up (S)|:star:|Healing|1|5|
 |6|Defense Up (L)|B||2|15|
 |7|Omniresistance|A||3|10|
 |8|Critical Up (S)|C||1|10|
