@@ -85,8 +85,8 @@ Offsets 0x48 through 0x53 are for known Skills, for a total of 12. In game, the 
 |74|Thunder Res Up|B|:arrow_double_down:|
 |75|Ice Res Up|B|:arrow_double_down:|
 |76|Dragon Res Up|B|:arrow_double_down:|
-|77|Critical Boost|B|
-|78|Recovery Speed Up|:large_blue_diamond:|Beast|
+|77|Critical Boost|:star:|Beast|4|
+|78|Recovery Speed Up|:large_blue_diamond:|Beast|2|
 |79|Extra Bomb Blasts|C||2|15|
 |80|Extend Fury|A||2|15|
 |81|Artful Dodger|B||2|5|
