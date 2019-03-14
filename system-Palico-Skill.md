@@ -7,55 +7,55 @@ Offsets 0x48 through 0x53 are for known Skills, for a total of 12. In game, the 
 :warning: :construction: 
 
 
-|Value|Skill|RNG|Bias|Unlock Level|Cost|
-|-----|-----|---|----|------------|----|
-|1|Health Up (S)|C||10|1|
-|2|Health Up (L)|B||20|2|
-|3|Attack Up (S)|:star:||5|1|
-|4|Attack Up (L)|B||15|3|
-|5|Defense Up (S)|
-|6|Defense Up (L)|
-|7|Omniresistance|A|
-|8|Critical Up (S)|
-|9|Critical Up (L)|
-|10|Handicraft|
-|11|Bombay Boost|
-|12|Element Attack Up|
-|13|Status Attack Up|
-|14|Knockout King|
-|15|Stamina Drain|
-|16|Guard (S)|
-|17|Guard (L)|
-|18|Guard Boost|
-|19|Support Priority|
-|20|Support Boost|
-|21|Support Move +1|
-|22|Pilfer Boost|
-|23|Revival Pro|A|
-|24|Heat/Bomb Res|
-|25|Negate Poison|C|
-|26|Negate Wind|
-|27|Negate Paralysis|
-|28|Negate Stun|
-|29|Negate Confusion|
-|30|Tremor Res|
-|31|Earplugs|B|
-|32|Negate Sleep|
-|33|Biology|C|
-|34|Iron Hide|
-|35|Non-Stick Fur|
-|36|Nine Lives (Attack)|
-|37|Nine Lives (Defense)|
-|38|Last Stand|:large_blue_diamond:|Charisma|
-|39|Anger Prone|
-|40|Counter Boost|
-|41|Monsterdar|:star:|Assist|
-|42|Boomerang Pro|
-|43|Pro Trapper|
-|44|Gathering Pro|
-|45|Slacker Slap|:star:|Charisma|
-|46|Horn Virtuoso|:star:|Healing|
-|47|Goldenfish Catcher|
+|Value|Skill|RNG|Bias|Cost|Unlock Level|
+|-----|-----|---|----|----|------------|
+|1|Health Up (S)|C||1|10|
+|2|Health Up (L)|B||2|20|
+|3|Attack Up (S)|:star:||1|5|
+|4|Attack Up (L)|B||3|15|
+|5|Defense Up (S)|:star:||1|5|
+|6|Defense Up (L)|B||2|15|
+|7|Omniresistance|A||3|10|
+|8|Critical Up (S)|C||1|10|
+|9|Critical Up (L)|B||2|20|
+|10|Handicraft|:large_blue_diamond:|Fighting|4|25|
+|11|Bombay Boost|:large_blue_diamond:|Bombing|3|20|
+|12|Element Attack Up|A||3|15|
+|13|Status Attack Up|A||4|20|
+|14|Knockout King|B||2|10|
+|15|Stamina Drain|C||1|5|
+|16|Guard (S)|:star:|Protection|1|5|
+|17|Guard (L)|B||2|15|
+|18|Guard Boost|:large_blue_diamond:|Protection|2|20|
+|19|Support Priority|A||3|15|
+|20|Support Boost|B||1|10|
+|21|Support Move +1|A||2|10|
+|22|Pilfer Boost|:large_blue_diamond:|Gathering|3|15|
+|23|Revival Pro|A||4|20|
+|24|Heat/Bomb Res|:star:|Bombing|1|
+|25|Negate Poison|C||1|5|
+|26|Negate Wind|C||2|10|
+|27|Negate Paralysis|C||1|5|
+|28|Negate Stun|B||1|10|
+|29|Negate Confusion|C||2|5|
+|30|Tremor Res|C||1|10|
+|31|Earplugs|B||2|10|
+|32|Negate Sleep|C||1|10|
+|33|Biology|C||1|15|
+|34|Iron Hide|C||1|10|
+|35|Non-Stick Fur|C||1|10|
+|36|Nine Lives (Attack)|B||4|15|
+|37|Nine Lives (Defense)|C||3|15|
+|38|Last Stand|:large_blue_diamond:|Charisma|3|25|
+|39|Anger Prone|B||2|10|
+|40|Counter Boost|B||2|10|
+|41|Monsterdar|:star:|Assist|2|5|
+|42|Boomerang Pro|C||1|5|
+|43|Pro Trapper|:large_blue_diamond:|Assist|3|10|
+|44|Gathering Pro|:star:|Gathering|1|5|
+|45|Slacker Slap|:star:|Charisma|1||
+|46|Horn Virtuoso|:star:|Healing|3|25|
+|47|Goldenfish Catcher|C||1|10|
 |48|Baddest Cat Ever|:arrow_double_down:|B|
 |49|High Cadence|:arrow_double_down:|B|
 |50|World's Strongest|:arrow_double_down:|B|
@@ -85,11 +85,11 @@ Offsets 0x48 through 0x53 are for known Skills, for a total of 12. In game, the 
 |74|Thunder Res Up|:arrow_double_down:|B|
 |75|Ice Res Up|:arrow_double_down:|B|
 |76|Dragon Res Up|:arrow_double_down:|B|
-|77|Critical Boost|
-|78|Recovery Speed Up|
-|79|Extra Bomb Blasts|
-|80|Extend Fury|
-|81|Artful Dodger|B|
+|77|Critical Boost|B|
+|78|Recovery Speed Up|:large_blue_diamond:|
+|79|Extra Bomb Blasts|C||2|15|
+|80|Extend Fury|A||2|15|
+|81|Artful Dodger|B||2|5|
 |82|Pro Experience|:arrow_double_down:|B|
 |83|Water Boost|:arrow_double_down:|B|
 |84|Ice Boost|:arrow_double_down:|B|
