@@ -56,51 +56,51 @@ Offsets 0x48 through 0x53 are for known Skills, for a total of 12. In game, the 
 |45|Slacker Slap|:star:|Charisma|1||
 |46|Horn Virtuoso|:star:|Healing|3|25|
 |47|Goldenfish Catcher|C||1|10|
-|48|Baddest Cat Ever|:arrow_double_down:|B|
-|49|High Cadence|:arrow_double_down:|B|
-|50|World's Strongest|:arrow_double_down:|B|
-|51|Zombie|:arrow_double_down:|B|
-|52|Desperation|:arrow_double_down:|B|
-|53|Nagatobimaru|:arrow_double_down:|B|
-|54|Fanalis|:arrow_double_down:|B|
-|55|Aera|:arrow_double_down:|B|
-|56|Ranged Attack Up|:arrow_double_down:|B|
-|57|Sonic Mini Bombay|:arrow_double_down:|B|
-|58|Fashion Sense|:arrow_double_down:|B|
-|59|Universal|:arrow_double_down:|B|
-|60|Bento Jutsu|:arrow_double_down:|B|
-|61|Jugido|:arrow_double_down:|B|
-|62|Diva|:arrow_double_down:|B|
-|63|Wind Waker|:arrow_double_down:|B|
-|64|Landmaster|:arrow_double_down:|B|
-|65|Super Mushroom|:arrow_double_down:|B|
-|66|Shopkeeping|:arrow_double_down:|B|
-|67|Triforce|:arrow_double_down:|B|
-|68|Morph Ball Bomb|:arrow_double_down:|B|
-|69|Megaflare|:arrow_double_down:|B|
-|70|DEF-centric|:arrow_double_down:|B|
-|71|STAM-centric|:arrow_double_down:|B|
-|72|Fire Res Up|:arrow_double_down:|B|
-|73|Water Res Up|:arrow_double_down:|B|
-|74|Thunder Res Up|:arrow_double_down:|B|
-|75|Ice Res Up|:arrow_double_down:|B|
-|76|Dragon Res Up|:arrow_double_down:|B|
+|48|Baddest Cat Ever|B|:arrow_double_down:|
+|49|High Cadence|B|:arrow_double_down:|
+|50|World's Strongest|B|:arrow_double_down:|
+|51|Zombie|B|:arrow_double_down:|
+|52|Desperation|B|:arrow_double_down:|
+|53|Nagatobimaru|B|:arrow_double_down:|
+|54|Fanalis|B|:arrow_double_down:|
+|55|Aera|B|:arrow_double_down:|
+|56|Ranged Attack Up|B|:arrow_double_down:|
+|57|Sonic Mini Bombay|B|:arrow_double_down:|
+|58|Fashion Sense|B|:arrow_double_down:|
+|59|Universal|B|:arrow_double_down:|
+|60|Bento Jutsu|B|:arrow_double_down:|
+|61|Jugido|B|:arrow_double_down:|
+|62|Diva|B|:arrow_double_down:|
+|63|Wind Waker|B|:arrow_double_down:|
+|64|Landmaster|B|:arrow_double_down:|
+|65|Super Mushroom|B|:arrow_double_down:|
+|66|Shopkeeping|B|:arrow_double_down:|
+|67|Triforce|B|:arrow_double_down:|
+|68|Morph Ball Bomb|B|:arrow_double_down:|
+|69|Megaflare|B|:arrow_double_down:|
+|70|DEF-centric|B|:arrow_double_down:|
+|71|STAM-centric|B|:arrow_double_down:|
+|72|Fire Res Up|B|:arrow_double_down:|
+|73|Water Res Up|B|:arrow_double_down:|
+|74|Thunder Res Up|B|:arrow_double_down:|
+|75|Ice Res Up|B|:arrow_double_down:|
+|76|Dragon Res Up|B|:arrow_double_down:|
 |77|Critical Boost|B|
-|78|Recovery Speed Up|:large_blue_diamond:|
+|78|Recovery Speed Up|:large_blue_diamond:|Beast|
 |79|Extra Bomb Blasts|C||2|15|
 |80|Extend Fury|A||2|15|
 |81|Artful Dodger|B||2|5|
-|82|Pro Experience|:arrow_double_down:|B|
-|83|Water Boost|:arrow_double_down:|B|
-|84|Ice Boost|:arrow_double_down:|B|
-|85|Dragon Boost|:arrow_double_down:|B|
-|86|Extend SP State|:arrow_double_down:|B|
-|87|Weakness Exploit|:arrow_double_down:|B|
-|88|Pro Burrower|:arrow_double_down:|B|
-|89|Guts|:arrow_double_down:|B|
-|90|Extend Beast|:arrow_double_down:|B|
-|91|Pro Hatter|:arrow_double_down:|B|
-|92|Felyne Protection|:arrow_double_down:|B|
-|93|Pro Transporter|:arrow_double_down:|B|
-|94|Extreme DEF-centric|:arrow_double_down:|B|
-|95|Pro Roller|:arrow_double_down:|B|
+|82|Pro Experience|B|:arrow_double_down:|
+|83|Water Boost|B|:arrow_double_down:|
+|84|Ice Boost|B|:arrow_double_down:|
+|85|Dragon Boost|B|:arrow_double_down:|
+|86|Extend SP State|B|:arrow_double_down:|
+|87|Weakness Exploit|B|:arrow_double_down:|
+|88|Pro Burrower|B|:arrow_double_down:|
+|89|Guts|B|:arrow_double_down:|
+|90|Extend Beast|B|:arrow_double_down:|
+|91|Pro Hatter|B|:arrow_double_down:|
+|92|Felyne Protection|B|:arrow_double_down:|
+|93|Pro Transporter|B|:arrow_double_down:|
+|94|Extreme DEF-centric|B|:arrow_double_down:|
+|95|Pro Roller|B|:arrow_double_down:|
