@@ -1,4 +1,4 @@
-The values stored at Palico offsets 0x28 through 0x2F indicate equipped Support Moves, for a total of 8 slots. In game, a Palico can only equip up to 7 Support Moves.
+The values stored at Palico offsets 0x28 through 0x2F indicate equipped Support Moves, for a total of 8 slots. At maximum level, a Palico can only equip up to 7 Support Moves.
 
 Offsets 0x38 through 0x47 are reserved for known Support Moves, for a total of 16 slots. However, the maximum number of Support Moves possible in game is 12 with the CCCCCCCC (or CCCCCCCCC Charisma) RNG.
 
