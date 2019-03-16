@@ -26,11 +26,11 @@ Offset (Hex)|Size|Description
 054|2|[Support Move RNG](#support-move-rng-0x54)
 056|2|[Skill RNG](#skill-rng-0x56)
 058|4|Original owner's ID (first half of Guild Card ID)
-05C|3|Bias-specific ID ?
-05F|1|Palico ID ?
+05C|3|[Scout ID](#scout-id-0x5c)
+05F|1|Palico ID
 060|60|Greeting
-09C|32|Name Giver
-0BC|32|Previous Master
+09C|32|Namegiver
+0BC|32|Last Master
 0DC|4|Unknown
 0E0|4|[Status](#status-0xe0)
 0E1|?|[Training](#training-0xe1)
@@ -98,3 +98,10 @@ Byte|Prowler
 ----|-------
 0|Not selected as Prowler
 1|Selected as Prowler
+
+### Scout ID (0x5C)
+:warning: **This is purely speculation.** :warning: 
+
+This number appears to be related to when the Palico was hired and possibly the scout settings used. It is the same for all Palicoes hired at the same time from any village, but changes after a quest is run. Set to `000000` for DLC Palicoes.
+
+Possible contributors to this number might be number of quests completed, scout settings (target, appearance, etc.), and level of Palicoes that can be scouted.
