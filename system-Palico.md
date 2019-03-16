@@ -69,7 +69,7 @@ Byte|Bias
 Byte|Status
 ----|------
 0|Not hired
-32|Standby (not doing anything
+32|Standby (not doing anything)
 33|Selected Palico 1
 34|Selected Palico 2
 40|Meownster Hunter
@@ -78,6 +78,8 @@ Byte|Status
 162|DLC selected Palico 1
 163|DLC selected Palico 2
 168|DLC Meownster Hunter
+
+DLC Palico status trend appears to be the regular value + 128.
 
 ### Training (0xE1)
 Byte|Training
