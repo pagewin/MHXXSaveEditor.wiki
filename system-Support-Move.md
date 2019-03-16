@@ -1,8 +1,12 @@
 The values stored at Palico offsets 0x28 through 0x2F indicate equipped Support Moves, for a total of 8 slots. At maximum level, a Palico can only equip up to 7 Support Moves.
 
-Offsets 0x38 through 0x47 are reserved for known Support Moves, for a total of 16 slots. 16 moves is obtainable by a 9C Charisma Palico or any 8C Palico.
+Offsets 0x38 through 0x47 are reserved for known Support Moves, for a total of 16 slots. 16 moves is obtainable by a C<sup>9</sup> Charisma Palico or any C<sup>8</sup> Palico.
 
 All Palicoes begin with a unique Bias support move, Herb Horn, and Mini Barrel Bombay. Non-Charisma Palicoes also have a secondary Support Move based on their Bias, but this one may be taught to other Palicoes.
+
+Unique Bias Move: :star:
+
+Secondary Bias Move: :large_blue_diamond: 
 
 |Value|Support Move|RNG|Bias|Unlock|
 |-----|------------|---|----|------|
