@@ -8,13 +8,14 @@
   * [Training](#training-0xe1)
   * [Job](#job-0xe2)
   * [Prowler](#prowler-0xe3)
+  * [Scout ID](#scout-id-0x5c)
 
 # Palico
 
 Offset (Hex)|Size|Description
 ------------|----|-----------
 000|32|Name
-020|4|XP
+020|4|EXP
 024|1|Level
 025|1|[Bias](#bias-0x25)
 026|1|Enthusiasm
@@ -32,9 +33,9 @@ Offset (Hex)|Size|Description
 09C|32|Namegiver
 0BC|32|Last Master
 0DC|4|Unknown
-0E0|4|[Status](#status-0xe0)
-0E1|?|[Training](#training-0xe1)
-0E2|?|[Current job](#job-0xe2)
+0E0|1|[Status](#status-0xe0)
+0E1|1|[Training](#training-0xe1)
+0E2|1|[Current job](#job-0xe2)
 0E3|1|[Prowler](#prowler-0xe3)
 0E4|42|Unknown
 10E|1|Unknown
