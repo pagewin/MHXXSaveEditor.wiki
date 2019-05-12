@@ -33,9 +33,9 @@ Secondary Bias Move: :large_blue_diamond:
 |21|Trampoliner|B||Yian Kut-Ku|
 |22|Vase of Vitality|B||Volvidon|
 |23|Parting Gift|C||Royal Ludroth|
-|24|Emergency Retreat|:large_blue_diamond:|Protection, Assist|Cephadrome|
+|24|Emergency Retreat|:large_blue_diamond:|Protection, Gathering|Cephadrome|
 |25|Big Boomerangs|C||Gendrome|
-|26|Piercing Boomerangs|:large_blue_diamond:|Fighting, Assist|Nargacuga|
+|26|Piercing Boomerangs|:large_blue_diamond:|Fighting, Gathering|Nargacuga|
 |27|Camouflage|:large_blue_diamond:|Bombing, Assist|Blangonga|
 |28|Weapon Upgrade|B||Glavenus|
 |29|Furr-ious|:star:|Fighting|-|
