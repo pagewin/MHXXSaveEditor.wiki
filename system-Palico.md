@@ -108,3 +108,37 @@ Byte|Prowler
 This number appears to be related to when the Palico was hired and possibly the scout settings used. It is the same for all Palicoes hired at the same time from any village, but changes after a quest is run. Set to `000000` for DLC Palicoes.
 
 Possible contributors to this number might be number of quests completed, scout settings (target, appearance, etc.), and level of Palicoes that can be scouted.
+
+### Support Move RNG (0x54)
+Charisma Palico Support Move RNGs come with one extra 'C' move. There is also a Charisma-only RNG: ABBB.
+
+Hex|RNG|Charisma?
+---|---|---------
+0x000E|CCCCCCCC
+0x010C|BBCCCC
+0x020B|BBBCC
+0x030A|BBBB
+0x040C|ACCCCC
+0x050B|ABCCC
+0x060A|ABBC
+0x000F|CCCCCCCCC|Y
+0x010D|BBCCCCC|Y
+0x020C|BBBCCC|Y
+0x030B|BBBBC|Y
+0x040D|ACCCCCC|Y
+0x050C|ABCCCC|Y
+0x060B|ABBCC|Y
+0x0709|ABBB|Y
+
+### Skill RNG (0x56)
+Hex|RNG
+---|---
+0x000C|CCCCCCCC
+0x010A|BBCCCC
+0x0209|BBBCC
+0x0308|BBBB
+0x040A|ACCCCC
+0x0509|ABCCC
+0x0608|ABBC
+0x0708|AACC
+0x0807|AAB
