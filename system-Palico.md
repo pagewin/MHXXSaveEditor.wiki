@@ -102,13 +102,6 @@ Byte|Prowler
 0|Not selected as Prowler
 1|Selected as Prowler
 
-### Scout ID (0x5C)
-:warning: **This is purely speculation.** :warning: 
-
-This number appears to be related to when the Palico was hired and possibly the scout settings used. It is the same for all Palicoes hired at the same time from any village, but changes after a quest is run. Set to `000000` for DLC Palicoes.
-
-Possible contributors to this number might be number of quests completed, scout settings (target, appearance, etc.), and level of Palicoes that can be scouted.
-
 ### Support Move RNG (0x54)
 Charisma Palico Support Move RNGs come with one extra 'C' move. There is also a Charisma-only RNG: ABBB.
 
@@ -142,3 +135,10 @@ Hex|RNG
 0x0608|ABBC
 0x0708|AACC
 0x0807|AAB
+
+### Scout ID (0x5C)
+:warning: **This is purely speculation.** :warning: 
+
+This number appears to be related to when the Palico was hired and possibly the scout settings used. It is the same for all Palicoes hired at the same time from any village, but changes after a quest is run. Set to `000000` for DLC Palicoes.
+
+Possible contributors to this number might be number of quests completed, scout settings (target, appearance, etc.), and level of Palicoes that can be scouted.
